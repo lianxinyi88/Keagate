@@ -1,13 +1,13 @@
 import GenericTransactionalWallet from '../GenericTransactionalWallet';
 import { Connection, clusterApiUrl, PublicKey, Keypair, Transaction, SystemProgram, LAMPORTS_PER_SOL, sendAndConfirmTransaction } from '@solana/web3.js';
-import { AvailableCoins, AvailableTickers } from "@snow/common/src";
+import { AvailableCoins, AvailableCurrencies } from "@snow/common/src";
 import base58 from "bs58";
 import { IFromNew } from "../../types";
 import config from "../../config";
 
 export default class TransactionalSolana extends GenericTransactionalWallet {
     private connection: Connection;
-    public currency: AvailableTickers = "sol";
+    public currency: AvailableCurrencies = "sol";
     public coinName: AvailableCoins = "Solana";
     static TRANSFER_FEE_LAMPORTS = 5000;
 
